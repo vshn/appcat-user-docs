@@ -27,7 +27,7 @@ spec:
 
 == Configure your DNS server
 
-On APPUiO Cloud we provide you with a cert-manager setup which you can use to create, sign, install and renew certificates for your domains running on APPUiO Cloud.
+On APPUiO we provide you with a cert-manager setup which you can use to create, sign, install and renew certificates for your domains running on APPUiO.
 
 To create a certificate for the Nextcloud FQDN in your domain, you need to create a CNAME record in your domain’s DNS pointing to your APPUiO Zone’s well-defined cname record.
 

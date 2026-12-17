@@ -1,13 +1,13 @@
-Follow these steps to login to APPUiO Cloud on your terminal:
+Follow these steps to login to APPUiO on your terminal:
 
-. Login to the APPUiO Cloud console:
+. Login to the APPUiO console:
 +
 [source,shell]
 --
 oc login --server=https://api.${zone}.appuio.cloud:6443
 --
 +
-You can find the exact URL of your chosen zone in the https://portal.appuio.cloud/zones[APPUiO Cloud Portal].
+You can find the exact URL of your chosen zone in the https://portal.appuio.cloud/zones[APPUiO Portal].
 +
 This command displays a URL on your terminal:
 +

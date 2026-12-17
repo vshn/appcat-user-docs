@@ -40,6 +40,7 @@ This is intentional: if PostgreSQL becomes unavailable, the Keycloak service wil
 
 NOTE: Please be aware that enabling high availability will use significantly more resources and will cost two to three times more.
 
-IMPORTANT: On APPUiO Cloud, it's currently not possible to deploy more than two instances, or more than a single instance that is larger than `standard-2`.
-Please contact https://docs.appuio.cloud/user/contact.html[APPUiO Cloud support], if this blocks you from running your application.
+IMPORTANT: On APPUiO, the https://docs.appuio.cloud/user/references/default-quota.html#default-values[default quota] limits the memory all instances in a namespace can request together.
+With the standard plans, that usually means no more than two instances, or a single instance larger than `standard-2`.
+To deploy more or larger instances, ask https://docs.appuio.cloud/user/contact.html[APPUiO support] for a higher quota.
 
