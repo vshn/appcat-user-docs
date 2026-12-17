@@ -41,8 +41,8 @@ spec:
       serviceLevel: guaranteed
 ----
 
-IMPORTANT: On APPUiO Cloud, the https://docs.appuio.cloud/user/references/default-quota.html#default-values[default quota] doesn't allow more than two instances, or more than a single instance that is larger than `standard-2`.
-To deploy more or larger instances, ask https://docs.appuio.cloud/user/contact.html[APPUiO Cloud support] for a higher quota.
+IMPORTANT: On APPUiO, the https://docs.appuio.cloud/user/references/default-quota.html#default-values[default quota] doesn't allow more than two instances, or more than a single instance that is larger than `standard-2`.
+To deploy more or larger instances, ask https://docs.appuio.cloud/user/contact.html[APPUiO support] for a higher quota.
 
 
 == ProxySQL

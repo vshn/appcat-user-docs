@@ -23,8 +23,8 @@ NOTE: Please be aware that enabling high availability will use significantly mor
 
 IMPORTANT: If you configure high availability, you might also want to configure the service level guaranteed. See xref:vshn-managed/postgresql/sla.adoc[Service Level Agreement].
 
-IMPORTANT: On APPUiO Cloud, the https://docs.appuio.cloud/user/references/default-quota.html#default-values[default quota] doesn't allow more than two instances, or more than a single instance that is larger than `standard-2`.
-To deploy more or larger instances, ask https://docs.appuio.cloud/user/contact.html[APPUiO Cloud support] for a higher quota.
+IMPORTANT: On APPUiO, the https://docs.appuio.cloud/user/references/default-quota.html#default-values[default quota] doesn't allow more than two instances, or more than a single instance that is larger than `standard-2`.
+To deploy more or larger instances, ask https://docs.appuio.cloud/user/contact.html[APPUiO support] for a higher quota.
 
 == Failover
 
