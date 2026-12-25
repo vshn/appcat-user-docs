@@ -1,6 +1,6 @@
 = How-To Access Service Logs
 
-NOTE: This page describes how to access the logs of a VSHN service deployed on https://docs.appuio.cloud/[APPUiO Cloud^].
+NOTE: This page describes how to access the logs of a VSHN service deployed on https://docs.appuio.cloud/[APPUiO^].
 
 == Via the Command Line [[viacli]]
 

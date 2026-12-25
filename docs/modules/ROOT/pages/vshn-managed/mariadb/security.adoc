@@ -27,7 +27,7 @@ spec:
 
 == Namespace RBAC
 
-On APPUiO Cloud, every member of the same organization to which the claim namespace belongs to has limited access to the namespace for debugging and port-fowarding.
+On APPUiO, every member of the same organization to which the claim namespace belongs to has limited access to the namespace for debugging and port-fowarding.
 
 On APPUiO Managed, we don't have this construct and no RBAC rules are deployed by default.
 

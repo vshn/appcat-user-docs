@@ -23,6 +23,9 @@ spec:
 
 NOTE: Please be aware that enabling high availability will use significantly more resources and will cost three times more.
 
+IMPORTANT: On APPUiO, the https://docs.appuio.cloud/user/references/default-quota.html#default-values[default quota] limits the memory all instances in a namespace can request together, so three instances of a larger plan may not fit.
+To deploy more or larger instances, ask https://docs.appuio.cloud/user/contact.html[APPUiO support] for a higher quota.
+
 === Endpoint changes and application restart
 
 When switching from a single-instance deployment to HA `instances: 3` the service endpoint used by your application changes. That endpoint is stored in the Kubernetes Secret defined in `writeConnectionSecretToRef`. Enabling HA updates that Secret. Because Kubernetes Secrets are typically read on startup, your application must be restarted to pick up the new endpoint value.

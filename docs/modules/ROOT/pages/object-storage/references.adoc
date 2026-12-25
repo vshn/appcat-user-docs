@@ -1,6 +1,6 @@
 = Object Storage References
 
-== APPUiO Cloud
+== APPUiO
 
 The following Cloud Provider references are available, to be used in the `ObjectBucket` object under `spec.compositionRef`
 
